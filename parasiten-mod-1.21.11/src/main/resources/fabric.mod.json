@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "virus",
+  "version": "${version}",
+  "name": "Virus: Parasiten",
+  "description": "Parasiten aus dem All breiten sich aus, infizieren Mobs und jagen dich.",
+  "authors": [
+    "Me!"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/virus/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.Virus"
+    ],
+    "client": [
+      "com.example.client.VirusClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "block.virus.parasite_block": "Parasitenblock",
+  "effect.virus.infection": "Infektion",
+  "entity.virus.parasite_host": "Parasiten-Wirt",
+  "entity.virus.parasite_crawler": "Parasiten-Krabbler",
+  "entity.virus.parasite_hunter": "Der Jäger"
+}
